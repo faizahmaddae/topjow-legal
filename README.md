@@ -17,6 +17,7 @@ thing to ask anyone to trust.
 | Roadstart — Maryland and Virginia permit-test preparation in six languages | <https://faizahmaddae.github.io/topjow-legal/roadstart/> |
 | SafeCalc+ Private Album / گالری مخفی (Hidden Gallery) — private photo and video vault | <https://faizahmaddae.github.io/topjow-legal/hiddengallery/support.html> |
 | مصارف (Masaref) — simple income and expense tracker in Dari, Persian and English | <https://faizahmaddae.github.io/topjow-legal/masaref/> |
+| شیرین‌سرا (Shirin Sara) — match-3 puzzles and the renovation of a family home, in Persian, Dari and English | <https://faizahmaddae.github.io/topjow-legal/shirinsara/> |
 
 Contact: support@topjow.org
 
@@ -55,3 +56,7 @@ repository (faizahmaddae/masaref).
 **`potionary-site` must not be deleted until Potionary's own Play listing has
 been pointed here.** That app is published, and a published app whose privacy
 policy URL 404s is a policy violation, not a broken link.
+
+Shirin Sara has an English policy (`shirinsara/index.html`) and one in
+فارسی/دری (`shirinsara/privacy-fa.html`). Their source is `store/legal/` in
+the game's repository (faizahmaddae/golshifteh).
