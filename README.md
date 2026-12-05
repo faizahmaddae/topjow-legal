@@ -19,6 +19,7 @@ thing to ask anyone to trust.
 | مصارف (Masaref) — simple income and expense tracker in Dari, Persian and English | <https://faizahmaddae.github.io/topjow-legal/masaref/> |
 | شیرین‌سرا (Shirin Sara) — match-3 puzzles and the renovation of a family home, in Persian, Dari and English | <https://faizahmaddae.github.io/topjow-legal/shirinsara/> |
 | جارو (Jaroo) — photo and video cleaner, in Persian, Dari and English | <https://faizahmaddae.github.io/topjow-legal/jaroo/> |
+| دیوکُش (Divkosh) — word-battle game, in Persian | <https://faizahmaddae.github.io/topjow-legal/divkosh/> |
 
 Contact: support@topjow.org
 
@@ -61,3 +62,7 @@ policy URL 404s is a policy violation, not a broken link.
 Shirin Sara has an English policy (`shirinsara/index.html`) and one in
 فارسی/دری (`shirinsara/privacy-fa.html`). Their source is `store/legal/` in
 the game's repository (faizahmaddae/golshifteh).
+
+Divkosh has an English policy (`divkosh/index.html`) and one in فارسی
+(`divkosh/privacy-fa.html`). Their source is `store/legal/` in the game's
+repository (faizahmaddae/divkosh).
